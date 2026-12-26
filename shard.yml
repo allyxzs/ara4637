@@ -1,0 +1,10 @@
+name: ara4637
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Basic Electronics Chronicler — basic electronics chronicler with timeline, milestones, notes and retrospective (ARA 4637, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4637:
+    main: src/main.cr
